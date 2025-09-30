@@ -1,0 +1,78 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #36c277;
+    margin: 0;
+}
+
+.calculator {
+    display: grid;
+    grid-template-rows: 1fr 4fr;
+    width: 320px;
+    height: 480px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    background-color: #000;
+}
+
+.calculator-display {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: #000;
+    color: white;
+    font-size: 2.5em;
+    padding: 10px 20px;
+}
+
+.display {
+    width: 100%;
+    text-align: right;
+}
+
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 20px;
+    background-color: #000;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    border: none;
+    cursor: pointer;
+    user-select: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #333;
+    color: white;
+}
+
+.button:active {
+    background-color: #d3d3d3;
+}
+
+.gray {
+    background-color: #a5a5a5;
+    color: black;
+}
+
+.orange {
+    background-color: #f2a33c;
+    color: white;
+}
+
+.large-button {
+    grid-column: span 2;
+    width: calc(60px * 2 + 10px);  /* Adjust width to span two columns */
+    height: 60px;
+    border-radius: 50px;  /* Make the large button rounded */
+}
